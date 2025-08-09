@@ -1,0 +1,118 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(#87CEEB, #fff);
+    background-image: url(./HD-wallpaper-beach-palm-ocean-art-surf-widescreen-16-9-background-beach-2560x1440.jpg);
+    background-position:center;
+    background-size: cover;
+    height:100vh;
+    font-family: sans-serif;
+}
+
+.robot {
+    animation: dance 1s infinite alternate ease-in-out;
+}
+
+@keyframes dance {
+    0% { transform: translateX(-10px) rotate(-3deg); }
+    25% { transform: translateY(-5px) rotate(3deg); }
+    50% { transform: translateX(10px) rotate(-3deg); }
+    75% { transform: translateY(5px) rotate(3deg); }
+    100% { transform: translateX(-10px) rotate(-3deg); }
+}
+
+.head {
+    width: 120px;
+    height: 120px;
+    background: #f70808;
+    border-radius: 70px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.antenna {
+    width: 6px;
+    height: 30px;
+    background: #c3e212;
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.eyes {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 10px 0;
+}
+
+.eye {
+    width: 20px;
+    height: 20px;
+    background: rgb(24, 149, 199);
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgb(7, 52, 59);
+}
+
+.body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.torso {
+    width: 100px;
+    height: 150px;
+    background: #1e0ff8;
+    border-radius: 10px;
+}
+
+.arm {
+    width: 20px;
+    height: 100px;
+    background: #c21ca6;
+    margin: 0 10px;
+    border-radius: 10px;
+}
+
+.legs {
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+    margin: auto;
+}
+
+.leg {
+    width: 20px;
+    height: 80px;
+    background: #04d431;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.cap{
+     width: 100px;
+    height: 20px;
+    background: rgb(24, 149, 199);
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgb(7, 52, 59);
+    margin-top: -110px;
+    margin-left: 15px;
+}
+.legs {
+    animation: kickLeft 0.35s infinite alternate ease-in-out;
+}
+
+
+
+@keyframes kickLeft {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(15deg) translateY(-5px); }
+}
+
+@keyframes kickRight {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(-15deg) translateY(-5px); }
+}
